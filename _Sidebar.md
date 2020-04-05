@@ -1,6 +1,0 @@
-- [[Solution Overview|Step 1]]
-- [[Configuration|Step 2]]
-- [[WebPart|Step 3]]
-- [[Document View|Step 4]]
-- [[Build Solution|Step 5]]
-- [[Demo|Step 6]]
