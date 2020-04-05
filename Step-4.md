@@ -4,7 +4,7 @@
 
 ### Main Class
 
-The document view will create a row element, with a column element for each file.
+The document view will initialize the SharePoint Callout Manager and generate a card for each file. Each card will be rendered in the row element created for this component.
 
 ```ts
 import { Components, ContextInfo, Helper, Icons, IconTypes } from "gd-sprest-bs";
@@ -49,7 +49,7 @@ export class DocView {
 
 ### Create Card
 
-The ```createCard``` method will generate a column element and append it to the row element. We will render an icon, and set the body to the file name. The card element and item information will be sent to the ```createCallout``` method to generate a document preview when hovering over the card.
+The ```createCard``` method will generate a card for each file and append it to a column element. An icon will be generated as the card header, and the card body will be set to the file name. The card element and item information will be sent to the ```createCallout``` method to generate a document preview when hovering over the card.
 
 ```ts
 // Creates a card
@@ -79,7 +79,7 @@ private createCard(item: ILibraryItem): Components.ICardProps {
 
 ### Create Callout
 
-The ```createCallout``` method generate a document preview when hovering over the card. A view and download action links will be created and displayed in the preview.
+The ```createCallout``` method creates a callout for each file. A document preview will be displayed when hovering over a card. Each callout will display view and download action links at the bottom of the document preview.
 
 ```ts
 // Create a callout for the card
