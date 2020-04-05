@@ -2,6 +2,8 @@
 
 # Document View
 
+### Main Class
+
 The document view will create a row element, with a column element for each file.
 
 ```ts
