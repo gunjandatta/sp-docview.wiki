@@ -13,5 +13,4 @@ This demo will give a step-by-step tutorial of creating a webpart displaying doc
 - [[Configuration|Step 2]]
 - [[WebPart|Step 3]]
 - [[Document View|Step 4]]
-- [[Build Solution|Step 5]]
-- [[Demo|Step 6]]
+- [[Demo|Step 5]]
