@@ -1,4 +1,4 @@
-- [[Solution Overview|Step 1]]
+- [[Overview|Step 1]]
 - [[Configuration|Step 2]]
 - [[WebPart|Step 3]]
 - [[Document View|Step 4]]
