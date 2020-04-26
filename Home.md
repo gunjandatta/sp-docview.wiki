@@ -2,6 +2,8 @@
 
 This demo will give a step-by-step tutorial of creating a webpart displaying documents.
 
+![Solution](images/demo.png)
+
 ## Required Tools
 
 - [NodeJS](https://nodejs.org/en/)
